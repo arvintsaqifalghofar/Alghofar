@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ucapan Idul Fitri</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #6dd5ed, #2193b0);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    .card {
+      background: rgba(255,255,255,0.1);
+      padding: 30px;
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      max-width: 400px;
+    }
+    h1 {
+      margin-bottom: 10px;
+    }
+    p {
+      line-height: 1.6;
+    }
+    .btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      background: white;
+      color: #2193b0;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #f1f1f1;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🌙 Selamat Idul Fitri 💖</h1>
+    <p>
+      Maaf ya kalau selama ini aku masih banyak salah ke kamu.
+      Di hari yang suci ini, aku pengen kita mulai lagi dengan hati yang lebih bersih.
+    </p>
+    <p>
+      Terima kasih sudah selalu ada buat aku. Semoga hubungan kita makin kuat ke depannya ❤️
+    </p>
+    <button class="btn" onclick="showMessage()">Klik Aku</button>
+  </div>
+
+  <script>
+    function showMessage() {
+      alert("Aku sayang kamu, selamat hari raya Idul Fitri 💕");
+    }
+  </script>
+</body>
+</html>
